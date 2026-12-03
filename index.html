@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kite Metal — Spend beautifully</title>
+<meta name="description" content="Kite Metal is a steel card with an AI accountant inside. Every tap is booked, matched and closed before you put it away.">
+<meta name="theme-color" content="#0D0B0E">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=5">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5"/></symbol>
+  <symbol id="i-nfc" viewBox="0 0 24 24"><path d="M8 7.5a6.5 6.5 0 0 1 0 9M11.5 5a10 10 0 0 1 0 14M15 2.5a13.5 13.5 0 0 1 0 19"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top" aria-label="Kite home"><i aria-hidden="true"></i>kite</a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#scene" data-ch="1">The card</a>
+    <a href="#scene" data-ch="3">Inside</a>
+    <a href="#scene" data-ch="4">Every tap</a>
+    <a href="#features" data-sec="features">Features</a>
+    <a href="#pricing" data-sec="pricing">Pricing</a>
+    <a href="#faq" data-sec="faq">FAQ</a>
+  </nav>
+  <div class="nav-end">
+    <button class="nav-sign" type="button" data-dlg="signin">Sign in</button>
+    <a class="pill pill--light" href="#cta">Reserve<svg class="ico"><use href="#i-arrow"/></svg></a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- One pinned scene: hero + the card's story -->
+  <section class="scene" id="scene" aria-label="Kite Metal card">
+    <div class="stage" id="stage">
+      <div class="sky" aria-hidden="true">
+        <img src="assets/img/sky-poster.jpg" alt="" width="1280" height="720" fetchpriority="high">
+        <video id="sky" muted loop playsinline preload="none" data-src-lg="assets/video/sky-720.mp4" data-src-sm="assets/video/sky-540.mp4"></video>
+      </div>
+      <div class="shade" aria-hidden="true"></div>
+
+      <h1 class="hero-type" id="hero-type">
+        <span class="ht-1"><span class="ht-in">Spend</span></span>
+        <span class="ht-2"><span class="ht-in"><em>beautifully.</em></span></span>
+      </h1>
+
+      <div class="card-wrap" id="card-wrap" aria-hidden="true">
+        <div class="card3d" id="card3d" data-finish="obsidian">
+          <div class="face front">
+            <i class="skin s-obsidian"></i><i class="skin s-ember"></i><i class="skin s-aurora"></i><i class="skin s-bone"></i>
+            <div class="glare"></div>
+            <div class="f-top"><span class="f-logo"><i></i>kite</span><svg class="f-nfc"><use href="#i-nfc"/></svg></div>
+            <div class="f-chip"></div>
+            <div class="f-bottom"><span>METAL</span><b>A. RUIZ</b></div>
+          </div>
+          <i class="slice" style="--z:1"></i><i class="slice" style="--z:2"></i><i class="slice" style="--z:3"></i><i class="slice" style="--z:4"></i><i class="slice" style="--z:5"></i><i class="slice" style="--z:6"></i><i class="slice" style="--z:7"></i>
+          <div class="coil"><svg viewBox="0 0 200 126"><rect x="18" y="14" width="164" height="98" rx="10"/><rect x="28" y="24" width="144" height="78" rx="8"/><rect x="38" y="34" width="124" height="58" rx="6"/></svg></div>
+          <div class="face back">
+            <i class="skin s-obsidian"></i><i class="skin s-ember"></i><i class="skin s-aurora"></i><i class="skin s-bone"></i>
+            <div class="glare"></div>
+            <div class="b-stripe"></div>
+            <div class="b-info"><span class="b-name">Ana Ruiz</span><span class="b-num">•••• •••• •••• 0921</span><span class="b-small">Number and CVV live in the Kite app</span></div>
+            <span class="b-logo"><i></i>kite</span>
+          </div>
+        </div>
+        <div class="card-shadow"></div>
+        <div class="rings"><i></i><i></i><i></i></div>
+      </div>
+
+      <ul class="labels" id="labels" aria-hidden="true">
+        <li class="lb lb-1"><b>Brushed steel skin</b><span>0.2 mm, bead-blasted</span></li>
+        <li class="lb lb-2"><b>NFC antenna</b><span>tap to pay, no battery</span></li>
+        <li class="lb lb-3"><b>EMV chip</b><span>secure element, EAL6+</span></li>
+        <li class="lb lb-4"><b>Steel core</b><span>0.8 mm, 18 g in total</span></li>
+      </ul>
+
+      <ul class="toasts" id="toasts" aria-hidden="true">
+        <li><span class="t-ic" style="--c:#C76B4A">C</span><span class="t-tx"><b>Café Lumen</b><small>Meals · receipt matched</small></span><span class="t-am">−€4.20</span><svg class="ico t-ok"><use href="#i-check"/></svg></li>
+        <li><span class="t-ic" style="--c:#0B2A5B">L</span><span class="t-tx"><b>Lufthansa</b><small>Travel · receipt matched</small></span><span class="t-am">−€1,286.40</span><svg class="ico t-ok"><use href="#i-check"/></svg></li>
+        <li><span class="t-ic" style="--c:#7B61FF">F</span><span class="t-tx"><b>Figma</b><small>Software · receipt matched</small></span><span class="t-am">−€540.00</span><svg class="ico t-ok"><use href="#i-check"/></svg></li>
+      </ul>
+
+      <div class="hero-foot" id="hero-foot">
+        <p class="hf-lede hero-in" style="--d:4">A steel card with an AI accountant inside. Every tap is booked, matched and closed before you put it away.</p>
+        <div class="finish hero-in" style="--d:5" role="radiogroup" aria-label="Card finish">
+          <span class="finish-name" id="finish-name">Obsidian</span>
+          <div class="swatches">
+            <button type="button" role="radio" aria-checked="true" data-f="obsidian" aria-label="Obsidian" style="--sw:linear-gradient(135deg,#3a383f,#0f0f12)"></button>
+            <button type="button" role="radio" aria-checked="false" data-f="ember" aria-label="Ember" style="--sw:linear-gradient(135deg,#FF9A6B,#F2557A 55%,#7E5CF0)"></button>
+            <button type="button" role="radio" aria-checked="false" data-f="aurora" aria-label="Aurora" style="--sw:conic-gradient(from 40deg,#b7f0ff,#d8b4ff,#ffc6a8,#c9ffe3,#b7f0ff)"></button>
+            <button type="button" role="radio" aria-checked="false" data-f="bone" aria-label="Bone" style="--sw:linear-gradient(135deg,#F4F0EA,#D9D2C7)"></button>
+          </div>
+        </div>
+        <form class="reserve hero-in" style="--d:6" id="reserve-form" novalidate>
+          <label class="sr" for="r-email">Work email</label>
+          <input id="r-email" type="email" placeholder="Work email" autocomplete="email" required>
+          <button class="pill pill--ember" type="submit">Reserve card<svg class="ico"><use href="#i-arrow"/></svg></button>
+          <p class="r-msg" id="r-msg" role="status"></p>
+        </form>
+      </div>
+      <div class="scroll-hint hero-in" style="--d:7" id="scroll-hint" aria-hidden="true"><i></i>Scroll</div>
+
+      <article class="chap chap--l" data-ch="1">
+        <span class="chap-n">01 — Material</span>
+        <h2>Eighteen grams of <em>steel.</em></h2>
+        <p>Machined, bead-blasted and edge-polished. It lands on the table with a sound people remember.</p>
+      </article>
+      <article class="chap chap--r" data-ch="2">
+        <span class="chap-n">02 — Privacy</span>
+        <h2>Nothing on the <em>front.</em></h2>
+        <p>Numbers live in the app and rotate on demand. The back keeps your name and nothing a stranger can use.</p>
+      </article>
+      <article class="chap chap--l chap--top" data-ch="3">
+        <span class="chap-n">03 — Inside</span>
+        <h2>Four layers, one <em>idea.</em></h2>
+        <p>Steel on the outside, a bank on the chip and an antenna that never needs a battery.</p>
+      </article>
+      <article class="chap chap--l chap--tap" data-ch="4">
+        <span class="chap-n">04 — Every tap</span>
+        <h2>Tap. It's <em>booked.</em></h2>
+        <p>The receipt is matched and the line is in your books before the terminal stops beeping.</p>
+      </article>
+
+      <div class="progress" aria-hidden="true"><i id="prog"></i></div>
+    </div>
+  </section>
+
+  <!-- ============ Features: pinned horizontal reel ============ -->
+  <section class="reel" id="features" aria-labelledby="reel-t">
+    <div class="reel-stage">
+      <header class="reel-head">
+        <span class="kicker">What the card does</span>
+        <h2 id="reel-t">Everything a card <em>should have been.</em></h2>
+      </header>
+      <div class="reel-track" id="reel-track">
+        <article class="panel" data-i="0">
+          <div class="vis vis-limit" aria-hidden="true">
+            <div class="lim-card"><span>Design team</span><b><span class="lim-v">€2,400</span><small> / €3,000</small></b><i class="lim-bar"><i></i></i><span class="lim-knob"></span></div>
+            <div class="lim-row"><span>Per person</span><b>€600</b></div><div class="lim-row"><span>Blocked</span><b>Gambling, ATM</b></div>
+          </div>
+          <span class="panel-n">01</span>
+          <h3>Limits that <em>think.</em></h3>
+          <p>Set them per person, per vendor or per project. Kite warns before a limit is hit, not after.</p>
+        </article>
+        <article class="panel" data-i="1">
+          <div class="vis vis-spawn" aria-hidden="true">
+            <i class="vc v1"><span>Figma</span><b>•• 3108</b></i><i class="vc v2"><span>AWS</span><b>•• 7740</b></i><i class="vc v3"><span>Offsite</span><b>•• 0215</b></i>
+            <span class="spawn-btn"><svg class="ico"><use href="#i-plus"/></svg>New virtual card</span>
+          </div>
+          <span class="panel-n">02</span>
+          <h3>A new card in <em>a second.</em></h3>
+          <p>One virtual card per vendor, so a leaked number only ever leaks one subscription.</p>
+        </article>
+        <article class="panel" data-i="2">
+          <div class="vis vis-receipt" aria-hidden="true">
+            <div class="rcpt"><i class="rcpt-scan"></i><b>CAFÉ LUMEN</b><small>Rue Oberkampf 12 · Paris</small><span class="rl"></span><span class="rl s"></span><span class="rl"></span><div class="rcpt-t"><span>TOTAL</span><span>€4.20</span></div></div>
+            <div class="chips-out"><span>Meals</span><span>VAT 10%</span><span class="ok"><svg class="ico"><use href="#i-check"/></svg>Matched</span></div>
+          </div>
+          <span class="panel-n">03</span>
+          <h3>Receipts read <em>themselves.</em></h3>
+          <p>Snap it or forward it. The AI reads the total, the VAT and the merchant, and books the line.</p>
+        </article>
+        <article class="panel" data-i="3">
+          <div class="vis vis-fx" aria-hidden="true">
+            <div class="fx-row"><span class="fx-c">EUR</span><b class="fx-v" data-to="1240.00">0.00</b></div>
+            <div class="fx-row"><span class="fx-c">USD</span><b class="fx-v" data-to="1349.12">0.00</b></div>
+            <div class="fx-row"><span class="fx-c">GBP</span><b class="fx-v" data-to="1061.44">0.00</b></div>
+            <div class="fx-row"><span class="fx-c">JPY</span><b class="fx-v" data-to="201380">0</b></div>
+            <span class="fx-note">Mid-market rate · €0 in fees</span>
+          </div>
+          <span class="panel-n">04</span>
+          <h3>Forty currencies. <em>Zero fees.</em></h3>
+          <p>Pay in the local currency at the real exchange rate, wherever the team happens to be.</p>
+        </article>
+        <article class="panel" data-i="4">
+          <div class="vis vis-freeze" aria-hidden="true">
+            <div class="fz-card"><i class="fz-frost"></i><span class="fz-logo"><i></i>kite</span><svg class="ico fz-snow"><use href="#i-snow"/></svg></div>
+            <span class="fz-toggle"><i></i></span><span class="fz-label">Card frozen</span>
+          </div>
+          <span class="panel-n">05</span>
+          <h3>Freeze it with <em>one tap.</em></h3>
+          <p>Lost it in a taxi? Freeze it in the app, order a new one and keep paying with the virtual card.</p>
+        </article>
+      </div>
+      <div class="reel-bar" aria-hidden="true"><i id="reel-bar"></i></div>
+    </div>
+  </section>
+
+  <!-- ============ Pricing ============ -->
+  <section class="light" id="pricing" aria-labelledby="price-t">
+    <header class="sec-head">
+      <span class="kicker kicker--dark">Pricing</span>
+      <h2 id="price-t">Pick your <em>card.</em></h2>
+      <div class="period" role="radiogroup" aria-label="Billing period">
+        <button type="button" role="radio" aria-checked="true" data-period="m">Monthly</button>
+        <button type="button" role="radio" aria-checked="false" data-period="y">Yearly <small>−20%</small></button>
+        <i class="period-thumb" aria-hidden="true"></i>
+      </div>
+    </header>
+    <div class="tiers">
+      <article class="tier rv" style="--d:0">
+        <div class="mini mini--core" aria-hidden="true"><span class="m-logo"><i></i>kite</span><span class="m-chip"></span><span class="m-tag">CORE</span></div>
+        <h3>Core</h3>
+        <p class="tier-lede">For small teams starting out.</p>
+        <p class="price"><b data-m="0" data-y="0">€0</b><span>forever</span></p>
+        <ul class="perks"><li>Recycled card for everyone</li><li>5 virtual cards per person</li><li>AI receipt matching</li><li>Email support</li></ul>
+        <a class="pill pill--outline" href="#cta" data-plan="Core">Start with Core<svg class="ico"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="tier tier--hot rv" style="--d:1">
+        <span class="tier-flag">Most chosen</span>
+        <div class="mini mini--metal" aria-hidden="true"><span class="m-logo"><i></i>kite</span><span class="m-chip"></span><span class="m-tag">METAL</span></div>
+        <h3>Metal</h3>
+        <p class="tier-lede">The steel card and the full AI ledger.</p>
+        <p class="price"><b data-m="14" data-y="11">€14</b><span>per card / month</span></p>
+        <ul class="perks"><li>18 g steel in four finishes</li><li>Unlimited virtual cards</li><li>AI ledger and month-end close</li><li>40 currencies, no FX fees</li><li>Priority support</li></ul>
+        <a class="pill pill--ember" href="#cta" data-plan="Metal">Reserve Metal<svg class="ico"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="tier rv" style="--d:2">
+        <div class="mini mini--black" aria-hidden="true"><span class="m-logo"><i></i>kite</span><span class="m-chip"></span><span class="m-tag">BLACK</span></div>
+        <h3>Black</h3>
+        <p class="tier-lede">For founders who live on planes.</p>
+        <p class="price"><b data-m="39" data-y="31">€39</b><span>per card / month</span></p>
+        <ul class="perks"><li>Black PVD steel, engraved</li><li>Everything in Metal</li><li>A finance manager who knows your books</li><li>1,300+ airport lounges</li><li>Travel insurance</li></ul>
+        <a class="pill pill--outline" href="#cta" data-plan="Black">Reserve Black<svg class="ico"><use href="#i-arrow"/></svg></a>
+      </article>
+    </div>
+    <p class="price-note">Prices exclude VAT. Cancel anytime. Yearly plans are billed once a year.</p>
+  </section>
+
+  <!-- ============ Quote ============ -->
+  <section class="quote" aria-label="What teams say">
+    <div class="q-wrap" id="quotes">
+      <figure class="q is-on"><blockquote>“We closed October in two days. The month before, it took our accountant two weeks.”</blockquote><figcaption><b>Lena Fischer</b> · COO, Northwind</figcaption></figure>
+      <figure class="q"><blockquote>“People ask about the card at every dinner. Finance asks about the ledger at every board meeting.”</blockquote><figcaption><b>Tomás Herrera</b> · Founder, Okra&amp;Co</figcaption></figure>
+      <figure class="q"><blockquote>“Forty people, nine countries, zero receipts chased by email. That alone paid for it.”</blockquote><figcaption><b>Mia Lund</b> · Head of Finance, Looma</figcaption></figure>
+    </div>
+    <div class="q-dots" role="tablist" aria-label="Quotes"><button type="button" role="tab" aria-selected="true" aria-label="Quote 1"></button><button type="button" role="tab" aria-selected="false" aria-label="Quote 2"></button><button type="button" role="tab" aria-selected="false" aria-label="Quote 3"></button></div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="light light--faq" id="faq" aria-labelledby="faq-t">
+    <header class="sec-head sec-head--faq">
+      <span class="kicker kicker--dark">FAQ</span>
+      <h2 id="faq-t">Good <em>questions.</em></h2>
+    </header>
+    <div class="faq">
+      <div class="acc"><button class="acc-q" type="button" aria-expanded="false">Is Kite a bank?<i aria-hidden="true"></i></button><div class="acc-a"><div><p>Kite is a finance platform. Money is held by our partner bank in segregated accounts and protected up to €100,000 per company.</p></div></div></div>
+      <div class="acc"><button class="acc-q" type="button" aria-expanded="false">How long does the steel card take to arrive?<i aria-hidden="true"></i></button><div class="acc-a"><div><p>Five to seven working days in the EU. Your virtual card works the minute your account is approved.</p></div></div></div>
+      <div class="acc"><button class="acc-q" type="button" aria-expanded="false">Can I change the finish later?<i aria-hidden="true"></i></button><div class="acc-a"><div><p>Yes. Each card can be re-issued in another finish once a year at no cost.</p></div></div></div>
+      <div class="acc"><button class="acc-q" type="button" aria-expanded="false">Which accounting tools does the AI ledger work with?<i aria-hidden="true"></i></button><div class="acc-a"><div><p>Xero, QuickBooks, DATEV, Sage and NetSuite. Books sync every night, or every hour on Metal and Black.</p></div></div></div>
+      <div class="acc"><button class="acc-q" type="button" aria-expanded="false">What happens if I lose the card?<i aria-hidden="true"></i></button><div class="acc-a"><div><p>Freeze it in the app with one tap. A new card ships the same day and your virtual cards keep working meanwhile.</p></div></div></div>
+      <div class="acc"><button class="acc-q" type="button" aria-expanded="false">Can I cancel anytime?<i aria-hidden="true"></i></button><div class="acc-a"><div><p>Yes. Monthly plans end at the next billing date; yearly plans are refunded for the unused months.</p></div></div></div>
+    </div>
+  </section>
+
+  <!-- ============ Final CTA ============ -->
+  <section class="cta" id="cta" aria-labelledby="cta-t">
+    <div class="cta-bg" aria-hidden="true"><img src="assets/img/sky-poster.jpg" alt="" width="1280" height="720" loading="lazy"></div>
+    <div class="cta-card" aria-hidden="true"><div class="spin"><i class="sp-f"><span class="m-logo"><i></i>kite</span><span class="m-chip"></span><span class="m-tag">METAL</span></i><i class="sp-b"></i></div></div>
+    <div class="cta-in">
+      <h2 id="cta-t">Your card is <em>waiting.</em></h2>
+      <p>Reserve it today. Approval takes about ten minutes, the virtual card works straight away.</p>
+      <form class="reserve reserve--cta" id="cta-form" novalidate>
+        <label class="sr" for="c-email">Work email</label>
+        <input id="c-email" type="email" placeholder="Work email" autocomplete="email" required>
+        <button class="pill pill--ember" type="submit"><span>Reserve <span id="cta-plan">Metal</span></span><svg class="ico"><use href="#i-arrow"/></svg></button>
+      </form>
+      <p class="cta-msg" id="cta-msg" role="status"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-top">
+    <a class="logo" href="#top" aria-label="Kite, back to top"><i aria-hidden="true"></i>kite</a>
+    <p>The steel card with an AI accountant inside.</p>
+  </div>
+  <div class="foot-grid">
+    <div><h4>Product</h4><a href="#scene">The card</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+    <div><h4>Company</h4><button type="button" data-dlg="about">About</button><button type="button" data-dlg="careers">Careers</button><button type="button" data-dlg="press">Press</button></div>
+    <div><h4>Contact</h4><a href="mailto:hello@kite.cards">hello@kite.cards</a><a href="tel:+4930555012">+49 30 555 012</a><span>Torstraße 140, Berlin</span></div>
+    <div><h4>Follow</h4><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://x.com/" target="_blank" rel="noopener">X</a></div>
+  </div>
+  <div class="foot-legal"><span>© 2026 Kite Cards GmbH · Demo project</span><nav aria-label="Legal"><button type="button" data-dlg="terms">Terms</button><button type="button" data-dlg="privacy">Privacy</button><button type="button" data-dlg="imprint">Imprint</button><button type="button" data-dlg="cookies">Cookies</button></nav></div>
+</footer>
+
+<dialog class="dlg" id="dlg" aria-labelledby="dlg-t"><div class="dlg-in"><button class="dlg-x" type="button" id="dlg-x" aria-label="Close"><svg class="ico"><use href="#i-close"/></svg></button><div id="dlg-c"></div></div></dialog>
+
+<script src="js/main.js?v=5"></script>
+</body>
+</html>
